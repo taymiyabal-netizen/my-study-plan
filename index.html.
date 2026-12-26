@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мой учебный план</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f5ef;
+  color: #344536;
+  margin: 0;
+  padding: 24px;
+}
+h1 { text-align: center; }
+p { text-align: center; color: #788477; }
+.menu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 30px;
+}
+.item {
+  background: white;
+  padding: 25px 12px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 2px 8px #00000010;
+}
+.icon { font-size: 28px; }
+</style>
+</head>
+<body>
+<h1>Мой учебный план</h1>
+<p>Моя дорога к знаниям</p>
+<div class="menu">
+  <div class="item">📅 Мой календарь</div>
+  <div class="item">📚 Мои предметы</div>
+  <div class="item">🎓 Экзамены</div>
+  <div class="item">📈 Мой прогресс</div>
+  <div class="item">⏰ Напоминания</div>
+  <div class="item">🔄 Повторение</div>
+</div>
+</body>
+</html>
